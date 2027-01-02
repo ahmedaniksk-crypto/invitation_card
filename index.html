@@ -95,21 +95,85 @@ border-radius:10px;transition:transform .25s ease,box-shadow .25s ease}
 .contact a{color:var(--wine);text-decoration:none}
 .brothers{columns:2;column-gap:25px;padding-left:18px;margin:0}
 .brothers li{font-size:12px;line-height:1.9;break-inside:avoid}
-.note:after{content:'✧';position:absolute;right:13px;bottom:8px;color:#c9a66d;font-size:16px;opacity:.8}.note{position:relative;text-align:center;margin:34px auto 0;max-width:700px;padding:22px 28px 25px;border:1px solid #dfc9b5;background:linear-gradient(135deg,#fffdf9,#f9eee8);box-shadow:0 10px 28px #3a26300b;font:italic 20px "Cormorant Garamond",serif;color:var(--wine)}
-.gift-illustration{display:block;width:104px;height:94px;margin:0 auto 12px;filter:drop-shadow(0 7px 8px #8d667033)}
+.note:after{content:'✧';position:absolute;right:13px;bottom:8px;color:#c9a66d;font-size:16px;opacity:.8}.note{position:relative;text-align:center;margin:28px auto 0;max-width:560px;padding:16px 20px 18px;border:1px solid #dfc9b5;background:linear-gradient(135deg,#fffdf9,#f9eee8);box-shadow:0 8px 22px #3a26300b;font:italic 17px/1.5 "Cormorant Garamond",serif;color:var(--wine)}
+.gift-illustration{display:block;width:76px;height:68px;margin:0 auto 7px;filter:drop-shadow(0 5px 6px #8d667033)}
 footer{text-align:center;border-top:1px solid #e4d5c8;margin:34px auto 0;padding-top:20px;font-size:11px;letter-spacing:1px;color:#796a72}
 [dir=rtl] body,[dir=rtl] .urdu{font-family:"Noto Nastaliq Urdu",serif}
+.gate-urdu{font-family:"Noto Nastaliq Urdu",serif;font-size:.62em;line-height:1.9;display:inline-block;margin-top:7px}
+[dir=rtl] .language-card,[dir=rtl] .panel,[dir=rtl] .note,[dir=rtl] footer{text-align:center}
+[dir=rtl] .panel p,[dir=rtl] .brothers{text-align:right}
+[dir=rtl] .brothers{padding-right:20px}
+[dir=rtl] .panel h3{padding-right:0;padding-left:38px}
+[dir=rtl] .panel h3:before{order:2}
+[dir=rtl] .contact a{unicode-bidi:isolate;direction:ltr}
 [dir=rtl] .brothers{padding-left:0;padding-right:18px}
 @media(max-width:650px){.grid{grid-template-columns:1fr}.details{padding-top:65px}.timeline{gap:6px}.time{padding:12px 4px}.time b{font-size:16px}.time span{font-size:9px}.brothers{columns:2}}
+
+/* Compact, balanced mobile layout with comfortable left/right margins */
+@media (max-width: 650px){
+  .language-gate{padding:16px 20px;}
+  .language-card{width:100%;max-width:300px;padding:19px 15px 18px;margin-inline:auto;border-radius:8px;}
+  .language-card:before{inset:5px;}
+  .language-flower{font-size:21px;margin-bottom:3px;line-height:1.1;}
+  .language-card .kicker{font-size:9px;letter-spacing:2px;margin:3px 0;}
+  .language-card h1{font-size:clamp(23px,6.5vw,29px);line-height:1.08;margin:5px 0 4px;}
+  .language-card p{font-size:14px;line-height:1.35;margin:5px 0 12px;}
+  .language-options{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;}
+  .language-options button{min-width:0;width:100%;padding:9px 5px;font-size:12px;}
+  .hero{padding:78px 15px 45px;}
+  .frame{width:100%;padding:28px 16px 42px;}
+  .details{padding:58px 14px 38px;}
+  .wrap{width:100%;}
+  .grid{gap:14px;}
+  .panel{padding:21px 17px 19px;border-radius:9px;}
+  .note{max-width:520px;margin:20px 2px 0;padding:13px 13px 15px;font-size:15px;line-height:1.45;}
+  .gift-illustration{width:62px;height:56px;margin-bottom:5px;}
+}
+@media (max-width: 380px){
+  .language-gate{padding-left:18px;padding-right:18px;}
+  .language-card{max-width:280px;padding:16px 12px 15px;}
+  .language-card h1{font-size:24px;}
+  .language-card p{font-size:13px;margin-bottom:10px;}
+  .language-options button{padding:8px 4px;}
+}
+/* Responsive type, spacing and overflow safeguards across phones, tablets and desktops */
+html,body{max-width:100%;overflow-x:hidden}
+img,svg{max-width:100%}
+.panel,.frame,.language-card{min-width:0;overflow-wrap:anywhere}
+@media (min-width:651px) and (max-width:900px){.wrap{width:min(760px,100%)}.grid{gap:16px}.panel{padding:24px 20px}.panel h3{font-size:23px}}
+@media (max-width:650px){
+  .kicker{letter-spacing:2px;font-size:9px;line-height:1.6}
+  .bismillah{margin:16px 0 8px}
+  h1{font-size:clamp(35px,10vw,52px);line-height:1.05}
+  .couple{font-size:clamp(25px,7.2vw,35px);overflow-wrap:anywhere}
+  .intro{font-size:clamp(16px,4.5vw,19px);line-height:1.55}
+  .date{font-size:10px;letter-spacing:1px;padding:10px 12px;max-width:100%}
+  .section-head h2{font-size:clamp(31px,8vw,42px)}
+  .section-head p{font-size:16px;line-height:1.7}
+  .panel h3{font-size:22px;line-height:1.35}
+  .panel p{font-size:13px;line-height:1.75;overflow-wrap:anywhere}
+  .timeline{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .time b{font-size:clamp(12px,3.5vw,16px)}
+  .time span{font-size:clamp(8px,2.4vw,10px);letter-spacing:.3px}
+  .brothers{columns:1}
+  .note p{font-size:clamp(14px,4vw,16px);line-height:1.7}
+  footer{font-size:10px;line-height:1.8;letter-spacing:.3px}
+}
+@media (max-width:360px){.hero{padding-left:10px;padding-right:10px}.frame{padding-left:12px;padding-right:12px}.panel{padding-left:14px;padding-right:14px}.timeline{gap:4px}.time{padding:10px 2px}}
+@media (max-height: 520px) and (max-width: 650px){
+  .language-card{padding-top:12px;padding-bottom:12px;}
+  .language-flower{display:none;}
+  .language-card p{margin-bottom:8px;}
+}
 </style>
 </head>
 <body class="awaiting-language">
 <div class="language-gate" id="languageGate">
  <div class="language-card">
   <div class="language-flower" aria-hidden="true">✿ ❀ ✿</div>
-  <div class="kicker">WELCOME</div>
-  <h1>Choose Your Language</h1>
-  <p>Please select the language for the invitation</p>
+  <div class="kicker" data-en="WELCOME" data-ur="خوش آمدید">WELCOME</div>
+  <h1>Choose Your Language<br><span class="gate-urdu">زبان منتخب کریں</span></h1>
+  <p>Please select the language for the invitation<br><span class="gate-urdu">براہِ کرم دعوت نامے کی زبان منتخب کریں</span></p>
   <div class="language-options">
    <button type="button" onclick="beginInvitation('en')">English</button>
    <button type="button" onclick="beginInvitation('ur')">اردو</button>
@@ -127,9 +191,9 @@ footer{text-align:center;border-top:1px solid #e4d5c8;margin:34px auto 0;padding
   <p class="kicker" data-en="SYED SHAKIL AHMAD cordially invites you to celebrate the" data-ur="سید شکیل احمد آپ کو مدعو کرتے ہیں">SYED SHAKIL AHMAD cordially invites you to celebrate the</p>
   <h1 data-en="Reception" data-ur="دعوتِ ولیمہ">Reception</h1>
   <div class="intro" data-en="of his youngest son" data-ur="اپنے سب سے چھوٹے بیٹے کی">of his youngest son</div>
-  <div class="couple">Syed Nafis Iqbal</div>
+  <div class="couple" data-en="Syed Nafis Iqbal" data-ur="سید نفیس اقبال">Syed Nafis Iqbal</div>
   <div class="amp">&amp;</div>
-  <div class="couple">Syeda Muzalfa Feroz</div>
+  <div class="couple" data-en="Syeda Muzalfa Feroz" data-ur="سیدہ مزلفہ فیروز">Syeda Muzalfa Feroz</div>
   <div class="sub" data-en="Daughter of Syed Muhammad Feroz" data-ur="سید محمد فیروز کی صاحبزادی">Daughter of Syed Muhammad Feroz</div>
   <div class="date" data-en="SATURDAY · 16 JANUARY · 2027" data-ur="ہفتہ · ۱۶ جنوری · ۲۰۲۷">SATURDAY · 16 JANUARY · 2027</div>
   <p class="intro" data-en="A joyful gathering of two families, shared blessings and a beautiful new beginning." data-ur="دو خاندانوں کی خوشیوں، دعاؤں اور ایک خوبصورت نئے آغاز کی تقریب۔">A joyful gathering of two families, shared blessings and a beautiful new beginning.</p>
@@ -147,33 +211,33 @@ footer{text-align:center;border-top:1px solid #e4d5c8;margin:34px auto 0;padding
   <div class="grid">
    <article class="panel">
     <h3 data-en="Reception Details" data-ur="تقریب کی تفصیلات">Reception Details</h3>
-    <p><strong data-en="Date:" data-ur="تاریخ:">Date:</strong> Saturday, 16 January 2027</p>
-    <p><strong data-en="Time:" data-ur="وقت:">Time:</strong> 1:00 PM – 4:00 PM</p>
-    <p><strong data-en="Gathering:" data-ur="تقریب:">Gathering:</strong> Family &amp; Friends</p>
+    <p><strong data-en="Date:" data-ur="تاریخ:">Date:</strong> <span data-en="Saturday, 16 January 2027" data-ur="ہفتہ، ۱۶ جنوری ۲۰۲۷">Saturday, 16 January 2027</span></p>
+    <p><strong data-en="Time:" data-ur="وقت:">Time:</strong> <span data-en="1:00 PM – 4:00 PM" data-ur="دوپہر ۱:۰۰ سے شام ۴:۰۰ بجے تک">1:00 PM – 4:00 PM</span></p>
+    <p><strong data-en="Gathering:" data-ur="تقریب:">Gathering:</strong> <span data-en="Family &amp; Friends" data-ur="اہلِ خانہ اور دوست احباب">Family &amp; Friends</span></p>
     <div class="timeline">
-     <div class="time"><b>01:00 PM</b><span data-en="Guest arrival" data-ur="مہمانوں کی آمد">Guest arrival</span></div>
-     <div class="time"><b>02:00 PM</b><span data-en="Celebration" data-ur="تقریب">Celebration</span></div>
-     <div class="time"><b>04:00 PM</b><span data-en="Farewell" data-ur="اختتام">Farewell</span></div>
+     <div class="time"><b data-en="01:00 PM" data-ur="دوپہر ۱:۰۰">01:00 PM</b><span data-en="Guest arrival" data-ur="مہمانوں کی آمد">Guest arrival</span></div>
+     <div class="time"><b data-en="02:00 PM" data-ur="دوپہر ۲:۰۰">02:00 PM</b><span data-en="Celebration" data-ur="تقریب">Celebration</span></div>
+     <div class="time"><b data-en="04:00 PM" data-ur="شام ۴:۰۰">04:00 PM</b><span data-en="Farewell" data-ur="اختتام">Farewell</span></div>
     </div>
    </article>
    <article class="panel">
     <h3 data-en="Wedding Venue" data-ur="تقریب کا مقام">Wedding Venue</h3>
-    <p><strong>Sterling Banquet</strong></p>
-    <p>3, Block J, North Nazimabad Town,<br>Karachi, Pakistan</p>
+    <p><strong data-en="Sterling Banquet" data-ur="سٹرلنگ بینکوئٹ">Sterling Banquet</strong></p>
+    <p data-en="3, Block J, North Nazimabad Town, Karachi, Pakistan" data-ur="۳، بلاک جے، نارتھ ناظم آباد ٹاؤن، کراچی، پاکستان">3, Block J, North Nazimabad Town, Karachi, Pakistan</p>
     <p><a class="contact" href="https://www.google.com/maps/search/?api=1&amp;query=Sterling+Banquet+3+Block+J+North+Nazimabad+Karachi" target="_blank" rel="noopener" data-en="View directions ↗" data-ur="راستہ دیکھیں ↗">View directions ↗</a></p>
    </article>
    <article class="panel contact">
     <h3 data-en="For Assistance" data-ur="رابطے کے لیے">For Assistance</h3>
     <p data-en="For further information, please contact:" data-ur="مزید معلومات کے لیے رابطہ کریں:">For further information, please contact:</p>
-    <p><strong>Syed Rizwan Haider</strong></p>
-    <p>WhatsApp · <a href="https://wa.me/923333443181">+92 333 3443181</a></p>
-    <p>WhatsApp · <a href="https://wa.me/15875961996">+1 (587) 596-1996</a></p>
+    <p><strong data-en="Syed Rizwan Haider" data-ur="سید رضوان حیدر">Syed Rizwan Haider</strong></p>
+    <p><span data-en="WhatsApp" data-ur="واٹس ایپ">WhatsApp</span> · <a href="https://wa.me/923333443181">+92 333 3443181</a></p>
+    <p><span data-en="WhatsApp" data-ur="واٹس ایپ">WhatsApp</span> · <a href="https://wa.me/15875961996">+1 (587) 596-1996</a></p>
    </article>
    <article class="panel">
     <h3 data-en="With Love from the Family" data-ur="اہلِ خانہ کی جانب سے">With Love from the Family</h3>
     <p data-en="The brothers welcome you to celebrate this joyful occasion:" data-ur="اس خوشی کے موقع پر بھائیوں کی جانب سے خوش آمدید:">The brothers welcome you to celebrate this joyful occasion:</p>
     <ul class="brothers">
-     <li>Md Moizul Hasan</li><li>Md Anwarul Hasan</li><li>Md Akhter Hossain</li><li>Md Monowar Hossain</li><li>Md Mozaffar Hossain</li><li>Md Buland Iqbal</li><li>Md Khalid Iqbal</li>
+     <li data-en="Md Moizul Hasan" data-ur="محمد معیز الحسن">Md Moizul Hasan</li><li data-en="Md Anwarul Hasan" data-ur="محمد انور الحسن">Md Anwarul Hasan</li><li data-en="Md Akhter Hossain" data-ur="محمد اختر حسین">Md Akhter Hossain</li><li data-en="Md Monowar Hossain" data-ur="محمد منور حسین">Md Monowar Hossain</li><li data-en="Md Mozaffar Hossain" data-ur="محمد مظفر حسین">Md Mozaffar Hossain</li><li data-en="Md Buland Iqbal" data-ur="محمد بلند اقبال">Md Buland Iqbal</li><li data-en="Md Khalid Iqbal" data-ur="محمد خالد اقبال">Md Khalid Iqbal</li>
     </ul>
    </article>
   </div>
