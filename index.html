@@ -943,6 +943,231 @@ html[lang="ur"] #language .langbox p{
   font-size:clamp(15px,2.5vw,19px);
 }
 
+
+
+/* Final responsive pass: language welcome card, hero and every invitation section */
+html,body{width:100%;max-width:100%;overflow-x:hidden}
+#language{
+  min-height:100svh;min-height:100dvh;
+  width:100%;padding:clamp(14px,3vw,36px);
+  display:grid;place-items:center;overflow:hidden;
+}
+#language .langbox{
+  box-sizing:border-box;width:min(100%,620px);min-width:0;
+  margin-inline:auto;padding:clamp(24px,5.5vw,58px) clamp(16px,5vw,48px);
+  border-radius:clamp(14px,2.5vw,26px);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:clamp(8px,1.7vw,16px);text-align:center;
+  overflow-wrap:anywhere;
+}
+#language .langbox>*{max-width:100%;min-width:0}
+#language .langbox h1{
+  margin:0;width:100%;font-size:clamp(34px,7.5vw,66px);
+  line-height:1.12;overflow-wrap:anywhere;
+}
+#language .langbox p{
+  margin:0 auto;max-width:36ch;font-size:clamp(15px,2.5vw,20px);
+  line-height:1.55;
+}
+#language .langbox .mini{
+  font-size:clamp(9px,1.5vw,12px);letter-spacing:clamp(1px,.35vw,3px);
+  line-height:1.5;overflow-wrap:anywhere;
+}
+#language .langbox .hero-flower{font-size:clamp(22px,5vw,36px);line-height:1.4}
+#language .langbox .actions{
+  width:100%;display:flex;flex-wrap:wrap;justify-content:center;
+  align-items:center;gap:12px;margin-top:clamp(8px,2vw,18px);
+}
+#language .langbox .actions .btn{
+  box-sizing:border-box;flex:1 1 130px;width:auto;min-width:0;
+  max-width:220px;min-height:46px;padding:12px 18px;
+  white-space:normal;overflow-wrap:anywhere;
+}
+#site{width:100%;max-width:100%;min-width:0;overflow:hidden}
+#site .hero{
+  box-sizing:border-box;width:100%;min-height:100svh;min-height:100dvh;
+  padding:clamp(64px,9vh,110px) clamp(12px,4vw,44px) clamp(32px,6vh,68px);
+  display:grid;place-items:center;overflow:hidden;
+}
+#site .hero .hero-inner{
+  box-sizing:border-box;width:min(100%,860px);min-width:0;
+  padding:clamp(20px,5vw,58px);margin-inline:auto;
+}
+#site .hero .hero-inner>*{max-width:100%;min-width:0}
+#site .hero .hero-title{font-size:clamp(36px,7.5vw,82px);line-height:1.18;overflow-wrap:anywhere}
+#site .hero .couple{font-size:clamp(24px,4.8vw,44px);line-height:1.35;overflow-wrap:anywhere}
+#site .hero .invite-line,#site .hero .hero-sub{max-width:680px;margin-inline:auto;line-height:1.65}
+#site .section{box-sizing:border-box;width:100%;padding:clamp(42px,7vw,82px) clamp(12px,3vw,32px)}
+#site .section>.wrap{box-sizing:border-box;width:min(100%,850px);padding:clamp(20px,4vw,34px) clamp(14px,3.5vw,28px);min-width:0}
+#site .cards{grid-template-columns:repeat(2,minmax(0,1fr));width:100%}
+#site .event,#site .venue-card,#site .gift{min-width:0;overflow-wrap:anywhere}
+#site .timeline{grid-template-columns:repeat(3,minmax(0,1fr));width:100%}
+#site .time{min-width:0;overflow-wrap:anywhere}
+#site .names-grid{grid-template-columns:repeat(4,minmax(0,1fr));width:100%}
+#site .brother{min-width:0;overflow-wrap:anywhere;word-break:normal}
+#site .contacts{width:100%;align-items:stretch}
+#site .contact{max-width:100%;min-width:0;overflow-wrap:anywhere}
+#site img{max-width:100%;height:auto}
+#site .venue-card p{overflow-wrap:anywhere}
+#site .btn{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+#site[dir="rtl"] .hero .hero-inner{height:auto!important;min-height:0!important}
+#site[dir="rtl"] .hero .hero-title,
+#site[dir="rtl"] .hero .couple,
+#site[dir="rtl"] .hero .hero-kicker,
+#site[dir="rtl"] .hero .host,
+#site[dir="rtl"] .hero .invite-line,
+#site[dir="rtl"] .hero .hero-sub{
+  overflow:visible;overflow-wrap:anywhere;
+}
+@media(max-width:700px){
+  #language{padding:16px}
+  #language .langbox{width:100%;max-width:520px;padding:30px 20px}
+  #site .cards{grid-template-columns:minmax(0,1fr);max-width:520px}
+  #site .timeline{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+  #site .time{padding:18px 5px}
+  #site .time b{font-size:clamp(18px,5vw,26px)}
+  #site .time span{font-size:clamp(12px,3.2vw,16px)}
+  #site .names-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  #site .brother{font-size:clamp(14px,3.8vw,18px);padding:13px 6px}
+  #site .contact{flex:1 1 100%;text-align:center}
+  #site .venue-card{padding:28px 14px}
+}
+@media(max-width:420px){
+  #language{padding:12px}
+  #language .langbox{padding:26px 14px;border-radius:15px}
+  #language .langbox h1{font-size:clamp(32px,10vw,42px)}
+  #language .langbox p{font-size:15px}
+  #language .langbox .actions{gap:8px}
+  #language .langbox .actions .btn{flex:1 1 100%;max-width:none;min-height:44px}
+  #site .hero{padding:66px 10px 30px}
+  #site .hero .hero-inner{padding:24px 12px!important}
+  #site .hero .hero-title{font-size:clamp(34px,10vw,46px)}
+  #site .hero .couple{font-size:clamp(22px,7vw,30px)}
+  #site .section{padding:42px 10px}
+  #site .section>.wrap{padding:22px 12px}
+  #site .timeline{grid-template-columns:1fr;max-width:260px}
+  #site .time{padding:14px 10px}
+  #site .names-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #site .heading{font-size:clamp(30px,9vw,42px)}
+  #site .copy{font-size:17px}
+}
+@media(max-width:340px){
+  #language .langbox .actions .btn{font-size:12px;padding:11px 8px}
+  #site .hero .hero-inner{padding-inline:9px!important}
+  #site .names-grid{grid-template-columns:1fr}
+  #site .brother{width:100%!important}
+}
+@media(orientation:landscape) and (max-height:560px){
+  #language{min-height:100dvh;padding:10px;overflow-y:auto}
+  #language .langbox{padding:18px 24px;gap:7px}
+  #language .langbox h1{font-size:clamp(30px,6vh,48px)}
+  #site .hero{min-height:100dvh;padding-top:64px;padding-bottom:24px}
+}
+
+
+
+/* Responsive book view after “Explore the invitation” */
+html.book-mode,html.book-mode body{
+  width:100%;height:100%;height:100dvh;max-width:100%;overflow:hidden;
+}
+html.book-mode #site.show{
+  width:100%;max-width:100%;height:100dvh;min-height:0;
+  overflow:hidden;box-sizing:border-box;
+}
+html.book-mode #site .section{
+  box-sizing:border-box;
+  width:100%;max-width:100%;
+  height:100dvh;min-height:100dvh;
+  padding:clamp(58px,7vh,86px) clamp(14px,4vw,52px) clamp(88px,12vh,112px);
+  overflow-x:hidden;overflow-y:auto;
+  -webkit-overflow-scrolling:touch;
+  overscroll-behavior:contain;
+  justify-content:flex-start;
+  align-items:center;
+}
+html.book-mode #site .section>.wrap{
+  box-sizing:border-box;
+  width:min(100%,850px);max-width:850px;min-width:0;
+  margin:0 auto;
+  padding:clamp(18px,3.5vw,32px) clamp(12px,3vw,26px);
+}
+html.book-mode #site .section .cards{
+  width:100%;max-width:720px;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+}
+html.book-mode #site .section .event,
+html.book-mode #site .section .venue-card,
+html.book-mode #site .section .gift,
+html.book-mode #site .section .contact,
+html.book-mode #site .section .brother,
+html.book-mode #site .section .time{
+  min-width:0;max-width:100%;overflow-wrap:anywhere;
+}
+html.book-mode #site .section .timeline{
+  width:100%;grid-template-columns:repeat(3,minmax(0,1fr));
+}
+html.book-mode #site .section .names-grid{
+  width:100%;grid-template-columns:repeat(4,minmax(0,1fr));
+}
+html.book-mode #site .section img{max-width:100%;height:auto}
+html.book-mode .book-controls{
+  box-sizing:border-box;left:0;right:0;width:100%;
+  padding:0 max(10px,env(safe-area-inset-left)) 0 max(10px,env(safe-area-inset-right));
+  gap:clamp(6px,1.5vw,16px);
+}
+html.book-mode .book-controls button{
+  min-width:0;max-width:42vw;white-space:normal;
+}
+@media(max-width:700px){
+  html.book-mode #site .section{
+    padding:62px 12px calc(88px + env(safe-area-inset-bottom));
+    justify-content:flex-start;
+  }
+  html.book-mode #site .section>.wrap{
+    width:100%;padding:20px 12px;margin:0 auto;
+  }
+  html.book-mode #site .section .cards{
+    grid-template-columns:minmax(0,1fr);max-width:520px;
+  }
+  html.book-mode #site .section .timeline{
+    grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;
+  }
+  html.book-mode #site .section .time{padding:15px 4px}
+  html.book-mode #site .section .time b{font-size:clamp(18px,5vw,25px)}
+  html.book-mode #site .section .time span{font-size:clamp(11px,3vw,15px)}
+  html.book-mode #site .section .names-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;
+  }
+  html.book-mode #site .section .brother{
+    padding:12px 5px;font-size:clamp(13px,3.7vw,17px);
+  }
+  html.book-mode #site .section .venue-card{padding:25px 12px}
+  html.book-mode #site .section .contact{flex:1 1 100%;text-align:center}
+  html.book-mode .book-controls{
+    bottom:max(8px,env(safe-area-inset-bottom));
+    gap:6px;padding-inline:8px;
+  }
+  html.book-mode .book-controls button{
+    min-height:42px;padding:8px 10px;font-size:11px;
+  }
+  html.book-mode .book-counter{min-width:38px;font-size:10px;letter-spacing:.5px}
+}
+@media(max-width:380px){
+  html.book-mode #site .section{padding-inline:8px}
+  html.book-mode #site .section>.wrap{padding-inline:8px}
+  html.book-mode #site .section .timeline{grid-template-columns:1fr;max-width:250px}
+  html.book-mode #site .section .names-grid{grid-template-columns:1fr}
+  html.book-mode #site .section .brother{width:100%!important}
+  html.book-mode .book-controls{gap:4px;padding-inline:5px}
+  html.book-mode .book-controls button{padding:7px 8px;font-size:10px}
+}
+@media(orientation:landscape) and (max-height:560px){
+  html.book-mode #site .section{
+    padding:52px 22px 76px;justify-content:flex-start;
+  }
+  html.book-mode #site .section>.wrap{padding:14px 18px}
+}
+
 </style>
 </head>
 <body>
